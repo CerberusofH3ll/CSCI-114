@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Notes_3_Part_1
+comment1.params=
+comment1.target=void\ myhello()
+comment2.params=
+comment2.target=java.lang.String\ hello()
+comment3.params=a\ b
+comment3.target=int\ add(int,\ int)
+comment4.params=number
+comment4.target=java.lang.String\ weekOfTheDay(int)
+comment5.params=first\ last
+comment5.target=java.lang.String\ myName(java.lang.String,\ java.lang.String)
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

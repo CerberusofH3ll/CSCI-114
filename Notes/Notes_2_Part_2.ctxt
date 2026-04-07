@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Notes_2_Part_2
+comment1.params=
+comment1.target=double\ step1()
+comment2.params=
+comment2.target=double\ step2()
+comment3.params=message
+comment3.target=double\ step12(java.lang.String)
+comment4.params=h\ w
+comment4.target=double\ step3(double,\ double)
+comment5.params=b
+comment5.target=java.lang.String\ step4(double)
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Notes_1_Part_1
+comment1.params=
+comment1.target=double\ givemepi()
+comment2.params=father\ child
+comment2.target=java.lang.String\ FatherChild(java.lang.String,\ java.lang.String)
+comment3.params=
+comment3.target=void\ hello3times()
+comment4.params=name
+comment4.target=void\ hello(java.lang.String)
+comment5.params=last_name\ first_name
+comment5.target=void\ hello(java.lang.String,\ java.lang.String)
+comment6.params=
+comment6.target=int\ giveme5()
+comment7.params=
+comment7.target=java.lang.String\ givemeyourname()
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9

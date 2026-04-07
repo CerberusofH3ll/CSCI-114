@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Notes_3_Part_2
+comment1.params=username\ password
+comment1.target=boolean\ validate(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getUserName()
+comment3.params=
+comment3.target=java.lang.String\ getPassword()
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5
